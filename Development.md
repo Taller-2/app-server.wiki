@@ -5,6 +5,7 @@
 Recomendado usar [`pyenv`](https://github.com/pyenv/pyenv).
 
 Mac: Usar Homebrew
+
 Linux:
 
 Instalar dependencias (Debian, Ubuntu):
