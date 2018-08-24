@@ -27,6 +27,7 @@ Crear un archivo `.python-version` en el root del directorio del proyecto con co
 ## Levantar la aplicación
 
 Instalar dependencias: `pip install -r requirements.txt`
+
 Levantar la aplicación: `sh scripts/run.sh`
 
 ## Testing
