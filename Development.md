@@ -33,5 +33,7 @@ Levantar la aplicación: `sh scripts/run.sh`
 ## Testing
 
 Flake8 (validador de [PEP8](https://www.python.org/dev/peps/pep-0008/) + extras: `sh scripts/flake8.sh`
+
 Pylint: `sh scripts/pylint.sh`
+
 Tests: `sh scripts/tests.sh`
