@@ -1,8 +1,7 @@
 # Guía de desarrollo
 
-## Instalar Python 3.6
-
-Recomendado usar [`pyenv`](https://github.com/pyenv/pyenv).
+## pyenv
+Ver [`pyenv`](https://github.com/pyenv/pyenv).
 
 Mac: Usar Homebrew
 
@@ -16,6 +15,7 @@ Instalar pyenv:
 
 `curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash`
 
+## Entorno virtual
 Instalar Python 3.6.6
 `pyenv install 3.6.6`
 
