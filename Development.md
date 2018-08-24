@@ -3,13 +3,17 @@
 ## Instalar Python 3.6
 
 Recomendado usar [`pyenv`](https://github.com/pyenv/pyenv).
-Instalar dependencias:
+
+Mac: Usar Homebrew
+Linux:
+
+Instalar dependencias (Debian, Ubuntu):
 ```
 apt-get install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev
 ```
 Instalar pyenv: 
-Mac: Usar Homebrew
-Linux: `curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash`
+
+`curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash`
 
 Instalar Python 3.6.6
 `pyenv install 3.6.6`
