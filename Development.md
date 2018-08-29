@@ -37,3 +37,23 @@ Flake8 (validador de [PEP8](https://www.python.org/dev/peps/pep-0008/) + extras)
 Pylint: `sh scripts/pylint.sh`
 
 Tests: `sh scripts/tests.sh`
+
+## Levantar mongoDB
+
+Instalarlo en la máquina, levantarlo ejecutando `mongod` en una terminal.
+Luego levantar el server, y probar. Por ejemplo, en este caso se creó un record (POST) para luego buscarlo (GET).
+Endpoint `/user` de prueba basado en este [tutorial](https://medium.com/@riken.mehta/full-stack-tutorial-flask-react-docker-ee316a46e876).
+
+```bash
+dylan@macOS: ~ $ curl --header "Content-Type: application/json" --request POST --data '{"name":"xyz","email":"xyz"}' http://localhost:5000/user
+{
+  "message": "User created successfully!", 
+  "ok": true
+}
+dylan@macOS: ~ $ curl --request GET http://localhost:5000/user?name=xyz
+{
+  "_id": "5b860a05a063c41231e517b2", 
+  "email": "xyz", 
+  "name": "xyz"
+}
+```
