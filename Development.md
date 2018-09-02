@@ -30,6 +30,8 @@ Instalar dependencias: `pip install -r requirements.txt`
 
 Levantar la aplicación: `sh scripts/run.sh`
 
+Con gunicorn: `export DB=mongodb://localhost:27017/myDatabase && gunicorn -w 4 index:app`
+
 ## Testing
 
 Flake8 (validador de [PEP8](https://www.python.org/dev/peps/pep-0008/) + extras): `sh scripts/flake8.sh`
