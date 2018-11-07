@@ -80,7 +80,7 @@ Salida:
   "email": "xyz", 
   "name": "xyz"
 }
-``
+```
 
 ## Criterio de cálculo de user score
 
