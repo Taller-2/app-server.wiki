@@ -80,4 +80,8 @@ Salida:
   "email": "xyz", 
   "name": "xyz"
 }
-```
+``
+
+## Criterio de cálculo de user score
+
+Publicar incrementa el score en 1, comprar en 5, vender en 10.
